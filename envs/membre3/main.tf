@@ -16,6 +16,17 @@ output "vpc_id" {
   value = module.vpc.vpc_id
 }
 
+module "network" {
+  source = "../../modules/network"
+  name   = var.membre
+  vpc_id = module.vpc.vpc_id
+}
+
+module "security" {
+  source = "../../modules/security"
+  name   = var.membre
+  vpc_id = module.vpc.vpc_id
+}
 
 
 
