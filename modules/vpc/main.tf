@@ -18,5 +18,5 @@ resource "aws_vpc" "G1" {
 }
 
 output "vpc_id" {
-  value = aws_vpc.G1
+  value = aws_vpc.G1.id
 }

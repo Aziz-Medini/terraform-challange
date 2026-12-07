@@ -15,6 +15,7 @@ variable "subnet_cidr" {
 resource "aws_subnet" "G1" {
   vpc_id     = var.vpc_id
   cidr_block = var.subnet_cidr
+  availability_zone = "us-east-1a"
 
   tags = {
     Name = "${var.name}-subnet"
